@@ -1,0 +1,112 @@
+{
+    "navbar": {
+        "brand": "SOCGEN Banking",
+        "portalTag": "Transactions Portal",
+        "dashboard": "Dashboard",
+        "logout": "Logout",
+        "language": "Language"
+    },
+    "dashboard": {
+        "title": "Banking Transaction History Portal",
+        "subtitle": "Track spending analytics, filter transaction activity, and export account statements.",
+        "dataFetchError": "Failed to fetch transaction data"
+    },
+    "filters": {
+        "title": "Filter Transactions",
+        "minAmount": "Min Amount",
+        "maxAmount": "Max Amount",
+        "allCategories": "All Categories",
+        "reset": "Reset"
+    },
+    "charts": {
+        "expenseShare": {
+            "title": "Expense Category Share",
+            "noData": "No expense data for selected filters",
+            "legendAria": "Expense category legend",
+            "legendTooltip": "{{category}}: {{percentage}}% • {{amount}}",
+            "totalCategories": "Total categories shown: {{count}}"
+        },
+        "monthlyTrend": {
+            "title": "Monthly Expense Trend",
+            "clearMonthFilter": "Clear Month Filter",
+            "noData": "No monthly expense data",
+            "hint": "Click any bar to apply month filter and open detailed insights.",
+            "drawerTitle": "{{month}} - Expense Insights",
+            "drawerFallbackTitle": "Expense Insights",
+            "dailySpendPattern": "Daily Spend Pattern",
+            "channelSpendMix": "Channel Spend Mix",
+            "statusMix": "Status Mix",
+            "topDebits": "High Value Debit Transactions (Top 6)",
+            "drawerNote": "This panel is intentionally different from the main dashboard grid: it focuses on month-specific behavioral insights and outlier spotting."
+        }
+    },
+    "grid": {
+        "title": "Transactions",
+        "exportExcel": "Export Excel",
+        "exportPdf": "Export PDF",
+        "totalRecords": "Total Records",
+        "totalDebit": "Total Debit",
+        "totalCredit": "Total Credit",
+        "infiniteHint": "Infinite row model enabled: keep scrolling to load more rows from the 1500-transaction dataset.",
+        "noTransactions": "No transactions found",
+        "columns": {
+            "transactionId": "Transaction ID",
+            "name": "Name",
+            "category": "Category",
+            "credit": "Credit",
+            "debit": "Debit",
+            "balance": "Balance",
+            "timestamp": "Timestamp",
+            "status": "Status",
+            "channel": "Channel",
+            "reference": "Reference"
+        }
+    },
+    "drawer": {
+        "stats": {
+            "transactions": "Transactions",
+            "totalDebit": "Total Debit",
+            "totalCredit": "Total Credit",
+            "netFlow": "Net Flow"
+        },
+        "columns": {
+            "channel": "Channel",
+            "share": "Share",
+            "amount": "Amount",
+            "status": "Status",
+            "count": "Count",
+            "transactionId": "Transaction ID",
+            "name": "Name",
+            "category": "Category",
+            "debit": "Debit",
+            "time": "Time"
+        }
+    },
+    "pages": {
+        "unauthorized": {
+            "title": "403",
+            "subtitle": "Unauthorized access. You do not have permission to view this page.",
+            "back": "Back to Dashboard"
+        },
+        "notFound": {
+            "title": "Page Not Found",
+            "subtitle": "The path you requested does not exist.",
+            "back": "Return to Dashboard"
+        },
+        "routeError": {
+            "title": "Routing Error",
+            "subtitleFallback": "Unexpected routing error occurred.",
+            "back": "Return to Dashboard"
+        },
+        "loggedOut": {
+            "title": "You are logged out",
+            "subtitle": "Your banking session has ended safely.",
+            "back": "Go to Dashboard"
+        }
+    },
+    "errorBoundary": {
+        "title": "Something went wrong",
+        "subtitle": "An unexpected application error occurred.",
+        "back": "Go to Dashboard"
+    }
+}

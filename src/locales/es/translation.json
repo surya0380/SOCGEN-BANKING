@@ -1,0 +1,112 @@
+{
+    "navbar": {
+        "brand": "SOCGEN Banca",
+        "portalTag": "Portal de Transacciones",
+        "dashboard": "Panel",
+        "logout": "Cerrar sesión",
+        "language": "Idioma"
+    },
+    "dashboard": {
+        "title": "Portal de Historial de Transacciones Bancarias",
+        "subtitle": "Sigue analíticas de gasto, filtra actividad de transacciones y exporta estados de cuenta.",
+        "dataFetchError": "No se pudieron cargar los datos de transacciones"
+    },
+    "filters": {
+        "title": "Filtrar Transacciones",
+        "minAmount": "Monto mínimo",
+        "maxAmount": "Monto máximo",
+        "allCategories": "Todas las categorías",
+        "reset": "Restablecer"
+    },
+    "charts": {
+        "expenseShare": {
+            "title": "Participación por Categoría de Gasto",
+            "noData": "No hay datos de gasto para los filtros seleccionados",
+            "legendAria": "Leyenda de categorías de gasto",
+            "legendTooltip": "{{category}}: {{percentage}}% • {{amount}}",
+            "totalCategories": "Total de categorías mostradas: {{count}}"
+        },
+        "monthlyTrend": {
+            "title": "Tendencia Mensual de Gastos",
+            "clearMonthFilter": "Limpiar filtro mensual",
+            "noData": "No hay datos mensuales de gasto",
+            "hint": "Haz clic en cualquier barra para aplicar el filtro mensual y abrir detalles.",
+            "drawerTitle": "{{month}} - Detalles de gastos",
+            "drawerFallbackTitle": "Detalles de gastos",
+            "dailySpendPattern": "Patrón diario de gasto",
+            "channelSpendMix": "Distribución por canal",
+            "statusMix": "Distribución por estado",
+            "topDebits": "Transacciones débito de alto valor (Top 6)",
+            "drawerNote": "Este panel es diferente a la tabla principal: se centra en insights mensuales y detección de valores atípicos."
+        }
+    },
+    "grid": {
+        "title": "Transacciones",
+        "exportExcel": "Exportar Excel",
+        "exportPdf": "Exportar PDF",
+        "totalRecords": "Registros totales",
+        "totalDebit": "Débito total",
+        "totalCredit": "Crédito total",
+        "infiniteHint": "Modelo de filas infinitas habilitado: desplázate para cargar más filas del conjunto de 1500 transacciones.",
+        "noTransactions": "No se encontraron transacciones",
+        "columns": {
+            "transactionId": "ID de transacción",
+            "name": "Nombre",
+            "category": "Categoría",
+            "credit": "Crédito",
+            "debit": "Débito",
+            "balance": "Balance",
+            "timestamp": "Fecha y hora",
+            "status": "Estado",
+            "channel": "Canal",
+            "reference": "Referencia"
+        }
+    },
+    "drawer": {
+        "stats": {
+            "transactions": "Transacciones",
+            "totalDebit": "Débito total",
+            "totalCredit": "Crédito total",
+            "netFlow": "Flujo neto"
+        },
+        "columns": {
+            "channel": "Canal",
+            "share": "Participación",
+            "amount": "Monto",
+            "status": "Estado",
+            "count": "Cantidad",
+            "transactionId": "ID de transacción",
+            "name": "Nombre",
+            "category": "Categoría",
+            "debit": "Débito",
+            "time": "Hora"
+        }
+    },
+    "pages": {
+        "unauthorized": {
+            "title": "403",
+            "subtitle": "Acceso no autorizado. No tienes permiso para ver esta página.",
+            "back": "Volver al panel"
+        },
+        "notFound": {
+            "title": "Página no encontrada",
+            "subtitle": "La ruta solicitada no existe.",
+            "back": "Volver al panel"
+        },
+        "routeError": {
+            "title": "Error de enrutamiento",
+            "subtitleFallback": "Ocurrió un error inesperado de enrutamiento.",
+            "back": "Volver al panel"
+        },
+        "loggedOut": {
+            "title": "Sesión cerrada",
+            "subtitle": "Tu sesión bancaria terminó de forma segura.",
+            "back": "Ir al panel"
+        }
+    },
+    "errorBoundary": {
+        "title": "Algo salió mal",
+        "subtitle": "Ocurrió un error inesperado en la aplicación.",
+        "back": "Ir al panel"
+    }
+}
